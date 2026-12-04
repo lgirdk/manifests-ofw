@@ -24,7 +24,6 @@
   <project remote="lgirdk" name="libsyswrapper"        path="src/libsyswrapper" />
   <project remote="lgirdk" name="libunpriv"            path="src/libunpriv" />
   <project remote="lgirdk" name="rdk-logger"           path="src/rdk-logger" />
-  <project remote="lgirdk" name="syslog-helper"        path="src/syslog-helper" />
   <project remote="lgirdk" name="json-rpc"             path="src/json-rpc" />
   <project remote="lgirdk" name="mtu-modifier"         path="src/mtu-modifier" />
   <project remote="lgirdk" name="notify-comp"          path="src/notify-comp" />
