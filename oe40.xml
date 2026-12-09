@@ -10,6 +10,7 @@
   <project remote="lgirdk" name="bitbake" path="openembedded-core/bitbake" revision="oe40-ofw-2609er6" />
   <project remote="lgirdk" name="openembedded-core" revision="oe40-ofw-2609er6" />
   <project remote="lgirdk" name="meta-openembedded" revision="oe40-ofw-2609er6" />
+  <project remote="lgirdk" name="meta-virtualization" revision="oe40-ofw-2609er6" />
 
   <!-- OFW specific meta layers -->
 
